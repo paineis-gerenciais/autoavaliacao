@@ -672,6 +672,41 @@
       .rank-index { width: 36px; font-size: .84rem; }
     }
 
+
+    @media (max-width: 900px) {
+      #view-autoavaliacao .composition-grid {
+        gap: 9px;
+      }
+
+      #view-autoavaliacao .composition-row {
+        gap: 0;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 8px 18px rgba(69,16,62,.07);
+      }
+
+      #view-autoavaliacao .composition-role {
+        min-height: 44px;
+        justify-content: flex-start;
+        text-align: left;
+        padding: 11px 13px 9px;
+        background: linear-gradient(90deg, #45103e, #55124f);
+        border-radius: 0;
+        box-shadow: none;
+      }
+
+      #view-autoavaliacao .composition-description {
+        min-height: 46px;
+        justify-content: flex-start;
+        text-align: left;
+        padding: 9px 13px 11px;
+        background: linear-gradient(90deg, #7d1e72, #9a3496);
+        border-radius: 0;
+        box-shadow: none;
+        margin-top: -1px;
+      }
+    }
+
     .print-header { display: none; }
     .print-logo { display: none; }
     @page { size: A4 landscape; margin: 11mm 9mm; }
@@ -1064,7 +1099,7 @@
     }
 
     function formatOrdinal(value) {
-      return `${value}.º`;
+      return `${value}º.`;
     }
 
     function updateDevelopmentSelector() {
