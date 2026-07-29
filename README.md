@@ -1,6 +1,6 @@
 # Autoavaliação
 
-Dashboard HTML estático pronto para GitHub Pages usando **Deploy from a branch**.
+Versão com a logo Motriz, pronta para GitHub Pages usando **Deploy from a branch**.
 
 ## Estrutura correta do repositório
 
